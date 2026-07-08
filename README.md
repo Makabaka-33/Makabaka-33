@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=24&duration=4000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=%F0%9F%91%8B+Hello%2C+I'm+%E2%9E%AA;jss+%7C+管理科学与工程+硕士在读;Python+%7C+ML+%7C+数据分析;寻找实习机会+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
